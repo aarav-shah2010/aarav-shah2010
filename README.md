@@ -4,6 +4,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1800&color=7AA2F7&center=true&vCenter=true&width=440&height=34&lines=quietly+shipping.;..." alt="typing" />
 
+<p><strong>Aarav Shah</strong> (<code>aarav-shah2010</code>) · Pittsburgh, PA · South Fayette High School</p>
+<p>Open-source developer tools, spatial interfaces, and experiments — <a href="https://github.com/aarav-shah2010/parallel">parallel</a> · <a href="https://github.com/aarav-shah2010/xray">xray</a> · <a href="https://github.com/aarav-shah2010/holodeck">holodeck</a> · <a href="https://github.com/aarav-shah2010/instinct">instinct</a> · <a href="https://github.com/aarav-shah2010/forgetting-lab">forgetting-lab</a> · <a href="https://github.com/aarav-shah2010/ftc">ftc</a></p>
+
 <br/>
 
 <picture>
