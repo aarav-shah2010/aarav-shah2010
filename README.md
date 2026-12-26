@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=130&section=header&text=marias&fontSize=42&fontColor=c9d1d9&fontAlignY=42&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1a1b26&height=130&section=header&text=aarav-shah2010&fontSize=38&fontColor=c9d1d9&fontAlignY=42&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1600&color=7AA2F7&center=true&vCenter=true&width=440&height=34&lines=quietly+shipping.;no." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1800&color=7AA2F7&center=true&vCenter=true&width=440&height=34&lines=quietly+shipping.;..." alt="typing" />
 
 <br/>
 
@@ -18,6 +18,10 @@
 
 <br/>
 
+<img src="https://streak-stats.demolab.com/?user=aarav-shah2010&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub streak" />
+
+<br/><br/>
+
 <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile activity" width="100%" />
 
 <table>
@@ -31,6 +35,6 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,50:161b22,100:0d1117&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:161b22,100:0d1117&height=90&section=footer" width="100%" />
 
 </div>
